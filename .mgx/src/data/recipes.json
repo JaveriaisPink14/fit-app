@@ -1,0 +1,219 @@
+[
+  {
+    "id": 1,
+    "name": "Grilled Chicken Salad",
+    "category": "lunch",
+    "calories": 320,
+    "protein": 35,
+    "carbs": 12,
+    "fat": 15,
+    "prepTime": 20,
+    "ingredients": [
+      "200g chicken breast",
+      "2 cups mixed greens",
+      "1 cucumber, diced",
+      "1 tomato, chopped",
+      "1 tbsp olive oil",
+      "1 tbsp lemon juice",
+      "Salt and pepper to taste"
+    ],
+    "instructions": [
+      "Season chicken breast with salt and pepper",
+      "Grill chicken for 6-8 minutes per side until cooked through",
+      "Let chicken rest for 5 minutes, then slice",
+      "Combine mixed greens, cucumber, and tomato in a bowl",
+      "Whisk olive oil and lemon juice together",
+      "Top salad with sliced chicken and dressing"
+    ],
+    "image": "/assets/Grilled.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Overnight Oats",
+    "category": "breakfast",
+    "calories": 280,
+    "protein": 12,
+    "carbs": 45,
+    "fat": 8,
+    "prepTime": 5,
+    "ingredients": [
+      "1/2 cup rolled oats",
+      "1/2 cup milk of choice",
+      "1 tbsp chia seeds",
+      "1 tbsp honey",
+      "1/4 cup berries",
+      "1 tbsp almond butter"
+    ],
+    "instructions": [
+      "Combine oats, milk, chia seeds, and honey in a jar",
+      "Stir well to combine",
+      "Refrigerate overnight",
+      "Top with berries and almond butter before serving"
+    ],
+    "image": "/assets/overnight.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Baked Salmon with Vegetables",
+    "category": "dinner",
+    "calories": 420,
+    "protein": 40,
+    "carbs": 20,
+    "fat": 22,
+    "prepTime": 30,
+    "ingredients": [
+      "200g salmon fillet",
+      "1 cup broccoli florets",
+      "1 bell pepper, sliced",
+      "1 zucchini, sliced",
+      "2 tbsp olive oil",
+      "1 lemon, sliced",
+      "Herbs and spices"
+    ],
+    "instructions": [
+      "Preheat oven to 400°F (200°C)",
+      "Place salmon and vegetables on a baking sheet",
+      "Drizzle with olive oil and season",
+      "Top salmon with lemon slices",
+      "Bake for 20-25 minutes until salmon flakes easily"
+    ],
+    "image": "/assets/baked.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Greek Yogurt Parfait",
+    "category": "snack",
+    "calories": 180,
+    "protein": 15,
+    "carbs": 25,
+    "fat": 4,
+    "prepTime": 5,
+    "ingredients": [
+      "1 cup Greek yogurt",
+      "1/4 cup granola",
+      "1/2 cup mixed berries",
+      "1 tbsp honey",
+      "1 tbsp chopped nuts"
+    ],
+    "instructions": [
+      "Layer half the yogurt in a glass",
+      "Add half the berries and granola",
+      "Repeat layers",
+      "Top with honey and nuts"
+    ],
+    "image": "/assets/greek.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Quinoa Buddha Bowl",
+    "category": "lunch",
+    "calories": 380,
+    "protein": 18,
+    "carbs": 52,
+    "fat": 12,
+    "prepTime": 25,
+    "ingredients": [
+      "1 cup cooked quinoa",
+      "1/2 avocado, sliced",
+      "1/2 cup chickpeas",
+      "1 cup spinach",
+      "1/4 cup shredded carrots",
+      "2 tbsp tahini dressing"
+    ],
+    "instructions": [
+      "Cook quinoa according to package instructions",
+      "Arrange quinoa in a bowl",
+      "Top with spinach, chickpeas, carrots, and avocado",
+      "Drizzle with tahini dressing"
+    ],
+    "image": "/assets/Quinoa.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Protein Smoothie",
+    "category": "breakfast",
+    "calories": 250,
+    "protein": 25,
+    "carbs": 30,
+    "fat": 6,
+    "prepTime": 5,
+    "ingredients": [
+      "1 scoop protein powder",
+      "1 banana",
+      "1 cup spinach",
+      "1 cup almond milk",
+      "1 tbsp almond butter",
+      "Ice cubes"
+    ],
+    "instructions": [
+      "Add all ingredients to a blender",
+      "Blend until smooth",
+      "Add ice for desired consistency",
+      "Pour into a glass and enjoy"
+    ],
+    "image": "/assets/protien.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Creamy Pasta Alfredo",
+    "category": "dinner",
+    "calories": 450,
+    "protein": 18,
+    "carbs": 55,
+    "fat": 20,
+    "prepTime": 25,
+    "ingredients": [
+      "200g fettuccine pasta",
+      "1 cup heavy cream",
+      "1/2 cup grated Parmesan cheese",
+      "2 cloves garlic, minced",
+      "2 tbsp butter",
+      "Salt and pepper to taste",
+      "Fresh parsley for garnish"
+    ],
+    "instructions": [
+      "Cook pasta according to package instructions until al dente",
+      "In a large pan, melt butter over medium heat",
+      "Add minced garlic and sauté for 1 minute",
+      "Pour in heavy cream and bring to a simmer",
+      "Stir in Parmesan cheese until melted and smooth",
+      "Season with salt and pepper",
+      "Drain pasta and toss with sauce",
+      "Garnish with fresh parsley before serving"
+    ],
+    "image": "/assets/pasta.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Seekh Kebab",
+    "category": "dinner",
+    "calories": 280,
+    "protein": 25,
+    "carbs": 8,
+    "fat": 18,
+    "prepTime": 30,
+    "ingredients": [
+      "500g ground beef or lamb",
+      "1 onion, finely chopped",
+      "2 cloves garlic, minced",
+      "1 inch ginger, grated",
+      "2 green chilies, finely chopped",
+      "2 tbsp fresh coriander, chopped",
+      "1 tbsp garam masala",
+      "1 tsp red chili powder",
+      "Salt to taste",
+      "2 tbsp oil for grilling"
+    ],
+    "instructions": [
+      "In a large bowl, mix ground meat with all ingredients except oil",
+      "Mix thoroughly and let marinate for 15 minutes",
+      "Divide mixture into 8 equal portions",
+      "Shape each portion into long sausages around skewers",
+      "Preheat grill or oven to 400°F (200°C)",
+      "Brush kebabs with oil",
+      "Grill for 15-20 minutes, turning occasionally until cooked through",
+      "Serve hot with mint chutney and lemon wedges"
+    ],
+    "image": "/assets/seekh_kabab.jpg"
+  }
+]

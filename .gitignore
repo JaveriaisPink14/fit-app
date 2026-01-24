@@ -1,0 +1,15 @@
+# Node / React
+node_modules/
+dist/
+build/
+
+# Environment
+
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+*.jar
