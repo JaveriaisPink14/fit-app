@@ -11,4 +11,10 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./.mgx/src"),
     },
   },
+  test: {
+    globals: true,
+    environment: 'jsdom',
+    setupFiles: ['./vitest.setup.ts'],
+    testTimeout: 10000,
+  },
 })

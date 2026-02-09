@@ -42,7 +42,7 @@ const imageMap: { [key: string]: string } = {
   '/src/assest/Quinoa.jpg': quinoaImg,
   '/src/assest/protien.jpg': proteinImg,
   '/src/assest/pasta.jpg': pastaImg,
-  '/src/assest/seekh kabab.jpg': seekhKababImg,
+  '/src/assest/seekh_kabab.jpg': seekhKababImg,
 };
 
 const RecipeCard: React.FC<RecipeCardProps> = ({ recipe, onClick, isExpanded, onClose }) => {

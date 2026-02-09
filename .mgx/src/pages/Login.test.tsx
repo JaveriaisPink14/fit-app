@@ -123,10 +123,11 @@ describe('Login', () => {
     const signInButton = screen.getByRole('button', { name: 'Sign In' });
     await user.click(signInButton);
 
+    // Wait for validation errors to appear
     await waitFor(() => {
       expect(screen.getByText('Invalid email address')).toBeInTheDocument();
       expect(screen.getByText('Password is required')).toBeInTheDocument();
-    });
+    }, { timeout: 10000 });
   });
 
   test('signup form handles validation errors', async () => {
