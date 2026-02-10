@@ -6,15 +6,13 @@ import path from 'path'
 export default defineConfig({
   root: ".mgx/src",
   plugins: [react()],
+  build: {
+    outDir: '../build',
+    emptyOutDir: true
+  },
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./.mgx/src"),
     },
-  },
-  test: {
-    globals: true,
-    environment: 'jsdom',
-    setupFiles: ['./vitest.setup.ts'],
-    testTimeout: 10000,
   },
 })
